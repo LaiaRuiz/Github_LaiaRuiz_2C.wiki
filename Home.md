@@ -15,4 +15,4 @@
 
 - Pero todo hay que decir que despues de que descargen toda su energia se tranforman en bolitas cariñosas 
 
-[Pagina Siguiente](Tipos%20de%20ninfa)
+[Pagina Siguiente](Tipos%20de%20Ninfa)
