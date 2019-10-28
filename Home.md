@@ -14,3 +14,5 @@
 [![logotipo](https://media1.tenor.com/images/913c2d2f29faba82e132881aebddba84/tenor.gif?itemid=14512860)](http.www.github.com)
 
 - Pero todo hay que decir que despues de que descargen toda su energia se tranforman en bolitas cariñosas 
+
+[Pagina Siguiente](Tipos%20de%20ninfa)
